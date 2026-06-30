@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MedCare Pharmacy - Your trusted neighborhood pharmacy offering quality medicines, vitamins, and healthcare products at affordable prices.">
+    <title>MedCare Pharmacy - Your Health, Our Priority</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ============================
+         NAVIGATION BAR
+         ============================ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-brand">
+                <div class="logo-icon">+</div>
+                <div class="brand-name">Med<span>Care</span></div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="medicines.html">Medicines</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-cart-btn" aria-label="Open shopping cart">
+                    🛒
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================
+         HERO SECTION
+         ============================ -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Your <span>Health</span>, Our Priority</h1>
+                <p>Welcome to MedCare Pharmacy, your trusted neighborhood pharmacy. We provide quality medicines, healthcare products, and professional pharmaceutical services at affordable prices. Your well-being is at the heart of everything we do.</p>
+                <div class="hero-buttons">
+                    <a href="medicines.html" class="btn btn-primary">Browse Medicines</a>
+                    <a href="contact.html" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-banner.png" alt="MedCare Pharmacy interior with organized medicine shelves">
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         FEATURED MEDICINES
+         ============================ -->
+    <section class="section" id="featured-medicines">
+        <div class="container">
+            <h2 class="section-title">Featured Medicines</h2>
+            <p class="section-subtitle">Explore our most popular and frequently purchased medicines, trusted by thousands of customers.</p>
+
+            <div class="medicine-grid">
+
+                <!-- Medicine Card 1 -->
+                <div class="medicine-card" data-name="Paracetamol 500mg" data-category="Pain Relief">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Paracetamol 500mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Pain Relief</span>
+                        <h3 class="card-title">Paracetamol 500mg</h3>
+                        <p class="card-desc">Effective pain reliever and fever reducer for headaches, body aches, and common cold symptoms.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 50</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="card-btn-details">View Details</button>
+                            <button class="card-btn-cart">🛒 Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medicine Card 2 -->
+                <div class="medicine-card" data-name="Amoxicillin 500mg" data-category="Antibiotics">
+                    <div class="card-image">
+                        <img src="images/medicine-capsules.png" alt="Amoxicillin 500mg capsules">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Antibiotics</span>
+                        <h3 class="card-title">Amoxicillin 500mg</h3>
+                        <p class="card-desc">Broad-spectrum antibiotic used to treat bacterial infections including throat, ear, and urinary infections.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 120</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="card-btn-details">View Details</button>
+                            <button class="card-btn-cart">🛒 Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medicine Card 3 -->
+                <div class="medicine-card" data-name="Vitamin C 1000mg" data-category="Vitamins">
+                    <div class="card-image">
+                        <img src="images/medicine-vitamins.png" alt="Vitamin C 1000mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Vitamins</span>
+                        <h3 class="card-title">Vitamin C 1000mg</h3>
+                        <p class="card-desc">High-potency Vitamin C supplement to boost immunity, support skin health, and fight free radicals.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 350</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="card-btn-details">View Details</button>
+                            <button class="card-btn-cart">🛒 Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medicine Card 4 -->
+                <div class="medicine-card" data-name="Cetirizine 10mg" data-category="Cold & Flu">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Cetirizine 10mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Cold &amp; Flu</span>
+                        <h3 class="card-title">Cetirizine 10mg</h3>
+                        <p class="card-desc">Antihistamine for relief from allergies, hay fever, runny nose, sneezing, and itchy or watery eyes.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 30</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="card-btn-details">View Details</button>
+                            <button class="card-btn-cart">🛒 Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medicine Card 5 -->
+                <div class="medicine-card" data-name="Omeprazole 20mg" data-category="Digestive Health">
+                    <div class="card-image">
+                        <img src="images/medicine-capsules.png" alt="Omeprazole 20mg capsules">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Digestive Health</span>
+                        <h3 class="card-title">Omeprazole 20mg</h3>
+                        <p class="card-desc">Proton pump inhibitor for treating acid reflux, heartburn, stomach ulcers, and gastric issues.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 80</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="card-btn-details">View Details</button>
+                            <button class="card-btn-cart">🛒 Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medicine Card 6 -->
+                <div class="medicine-card" data-name="Metformin 500mg" data-category="Diabetes">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Metformin 500mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Diabetes</span>
+                        <h3 class="card-title">Metformin 500mg</h3>
+                        <p class="card-desc">First-line medication for managing Type 2 diabetes. Helps control blood sugar levels effectively.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 90</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="card-btn-details">View Details</button>
+                            <button class="card-btn-cart">🛒 Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medicine Card 7 -->
+                <div class="medicine-card" data-name="Hydrocortisone Cream" data-category="Skin Care">
+                    <div class="card-image">
+                        <img src="images/medicine-cream.png" alt="Hydrocortisone Cream tube">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Skin Care</span>
+                        <h3 class="card-title">Hydrocortisone Cream</h3>
+                        <p class="card-desc">Topical corticosteroid cream for relief from itching, redness, swelling, and skin irritation.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 150</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="card-btn-details">View Details</button>
+                            <button class="card-btn-cart">🛒 Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medicine Card 8 -->
+                <div class="medicine-card" data-name="Bandages Pack" data-category="First Aid">
+                    <div class="card-image">
+                        <img src="images/first-aid.png" alt="First aid bandages pack">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">First Aid</span>
+                        <h3 class="card-title">Bandages Pack</h3>
+                        <p class="card-desc">Sterile adhesive bandages pack for wound care. Includes various sizes for cuts and minor injuries.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 75</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="card-btn-details">View Details</button>
+                            <button class="card-btn-cart">🛒 Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="text-align: center; margin-top: 35px;">
+                <a href="medicines.html" class="btn btn-outline">View All Medicines</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         CATEGORIES SECTION
+         ============================ -->
+    <section class="section bg-light" id="categories">
+        <div class="container">
+            <h2 class="section-title">Medicine Categories</h2>
+            <p class="section-subtitle">Browse our wide range of healthcare categories to find exactly what you need.</p>
+
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">💊</div>
+                    <div class="category-info">
+                        <h3>Pain Relief</h3>
+                        <p>Tablets, capsules, and topical solutions for pain management</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🤧</div>
+                    <div class="category-info">
+                        <h3>Cold &amp; Flu</h3>
+                        <p>Antihistamines, decongestants, and cough syrups</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">💛</div>
+                    <div class="category-info">
+                        <h3>Vitamins</h3>
+                        <p>Essential vitamins and mineral supplements for daily health</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🩸</div>
+                    <div class="category-info">
+                        <h3>Diabetes</h3>
+                        <p>Blood sugar management medicines and monitoring supplies</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">❤️</div>
+                    <div class="category-info">
+                        <h3>Heart Care</h3>
+                        <p>Cardiovascular health medicines and blood pressure support</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🧴</div>
+                    <div class="category-info">
+                        <h3>Skin Care</h3>
+                        <p>Creams, ointments, and lotions for skin conditions</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🩹</div>
+                    <div class="category-info">
+                        <h3>First Aid</h3>
+                        <p>Bandages, antiseptics, and emergency care supplies</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">👶</div>
+                    <div class="category-info">
+                        <h3>Baby Care</h3>
+                        <p>Baby medicines, creams, and healthcare essentials</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🫁</div>
+                    <div class="category-info">
+                        <h3>Digestive Health</h3>
+                        <p>Antacids, probiotics, and digestive wellness products</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         WHY CHOOSE US
+         ============================ -->
+    <section class="section" id="why-choose-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose MedCare?</h2>
+            <p class="section-subtitle">We are committed to providing the best pharmaceutical care to our community.</p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏥</div>
+                    <h3>Licensed Pharmacy</h3>
+                    <p>We are a fully licensed and registered pharmacy, operating in compliance with all healthcare regulations and standards.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Service</h3>
+                    <p>We value your time. Our efficient team ensures quick prescription processing and minimal wait times for all customers.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Quality Medicines</h3>
+                    <p>All our medicines are sourced from authorized distributors and reputable pharmaceutical companies to ensure quality.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Affordable Prices</h3>
+                    <p>We believe healthcare should be accessible. Our competitive pricing makes quality medicines affordable for everyone.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Trusted Healthcare</h3>
+                    <p>With over 10 years of service, we have built a strong reputation for trust and reliability in our community.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍⚕️</div>
+                    <h3>Experienced Staff</h3>
+                    <p>Our qualified pharmacists and healthcare professionals are always ready to guide you with the right medication advice.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         CUSTOMER TESTIMONIALS
+         ============================ -->
+    <section class="section bg-light" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <p class="section-subtitle">Hear from the people who trust MedCare Pharmacy for their healthcare needs.</p>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">I have been a regular customer at MedCare for over three years now. The staff is always helpful, the medicines are genuine, and the prices are very reasonable. Highly recommended for anyone looking for a reliable pharmacy.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AK</div>
+                        <div class="testimonial-info">
+                            <h4>Ahmed Khan</h4>
+                            <p>Regular Customer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">The pharmacist at MedCare always takes the time to explain my medications properly. They helped me understand my diabetes medicines and their proper dosage. I feel safe and cared for every time I visit.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SF</div>
+                        <div class="testimonial-info">
+                            <h4>Sara Fatima</h4>
+                            <p>Loyal Customer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">Quick service and genuine products at competitive prices. I recently needed some urgent medicines late in the evening and MedCare was open. Their extended hours are a huge plus for working professionals like me.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">UI</div>
+                        <div class="testimonial-info">
+                            <h4>Usman Iqbal</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         FOOTER
+         ============================ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <!-- About Column -->
+                <div class="footer-about">
+                    <h3>Med<span>Care</span></h3>
+                    <p>MedCare Pharmacy is your trusted neighborhood pharmacy providing quality medicines, healthcare products, and professional pharmaceutical services since 2014. We are committed to your health and well-being.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="medicines.html">Medicines</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="medicines.html">Pain Relief</a></li>
+                        <li><a href="medicines.html">Cold &amp; Flu</a></li>
+                        <li><a href="medicines.html">Vitamins</a></li>
+                        <li><a href="medicines.html">First Aid</a></li>
+                        <li><a href="medicines.html">Diabetes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <span class="contact-icon">📧</span>
+                            <span>info@medcarepharmacy.com</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <span>+92 300 1234567</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>123 Health Street, Medical Plaza, Lahore, Pakistan</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">🕐</span>
+                            <span>Mon - Sat: 9:00 AM - 10:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 MedCare Pharmacy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

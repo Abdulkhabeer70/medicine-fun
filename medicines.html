@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our complete collection of quality medicines including pain relievers, antibiotics, vitamins, diabetes care, skin care, and first aid products.">
+    <title>Our Medicines - MedCare Pharmacy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ============================
+         NAVIGATION BAR
+         ============================ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-brand">
+                <div class="logo-icon">+</div>
+                <div class="brand-name">Med<span>Care</span></div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="medicines.html" class="active">Medicines</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-cart-btn" aria-label="Open shopping cart">
+                    🛒
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================
+         PAGE HEADER
+         ============================ -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Medicines</h1>
+            <p>Browse our complete range of quality medicines and healthcare products.</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Medicines</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================
+         SEARCH SECTION
+         ============================ -->
+    <div class="search-section">
+        <div class="container">
+            <div class="search-wrapper">
+                <input type="text" id="medicineSearch" class="search-input" placeholder="Search medicines by name or category..." aria-label="Search medicines">
+            </div>
+            <p class="search-info">Showing <span id="resultCount">30</span> medicines</p>
+        </div>
+    </div>
+
+    <!-- ============================
+         FILTER BAR
+         ============================ -->
+    <section class="section medicines-page" id="medicines-list">
+        <div class="container">
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Pain Relief">Pain Relief</button>
+                <button class="filter-btn" data-filter="Cold & Flu">Cold &amp; Flu</button>
+                <button class="filter-btn" data-filter="Antibiotics">Antibiotics</button>
+                <button class="filter-btn" data-filter="Vitamins">Vitamins</button>
+                <button class="filter-btn" data-filter="Diabetes">Diabetes</button>
+                <button class="filter-btn" data-filter="Heart Care">Heart Care</button>
+                <button class="filter-btn" data-filter="Digestive Health">Digestive Health</button>
+                <button class="filter-btn" data-filter="Skin Care">Skin Care</button>
+                <button class="filter-btn" data-filter="First Aid">First Aid</button>
+                <button class="filter-btn" data-filter="Baby Care">Baby Care</button>
+                <button class="filter-btn" data-filter="Eye Care">Eye Care</button>
+            </div>
+
+            <!-- ============================
+                 MEDICINE CARDS GRID
+                 ============================ -->
+            <div class="medicine-grid">
+
+                <!-- 1. Paracetamol 500mg -->
+                <div class="medicine-card" data-name="Paracetamol 500mg" data-category="Pain Relief">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Paracetamol 500mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Pain Relief</span>
+                        <h3 class="card-title">Paracetamol 500mg</h3>
+                        <p class="card-desc">Effective pain reliever and fever reducer. Used for headaches, body aches, toothaches, and cold symptoms.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 50</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="card-btn-details">View Details</button>
+                            <button class="card-btn-cart">🛒 Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Panadol Extra -->
+                <div class="medicine-card" data-name="Panadol Extra" data-category="Pain Relief">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Panadol Extra tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Pain Relief</span>
+                        <h3 class="card-title">Panadol Extra</h3>
+                        <p class="card-desc">Enhanced formula with paracetamol and caffeine for stronger pain relief. Ideal for headaches and migraines.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 85</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 3. Brufen 400mg -->
+                <div class="medicine-card" data-name="Brufen 400mg" data-category="Pain Relief">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Brufen 400mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Pain Relief</span>
+                        <h3 class="card-title">Brufen 400mg</h3>
+                        <p class="card-desc">Non-steroidal anti-inflammatory drug for pain, inflammation, and fever. Effective for joint and muscle pain.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 70</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 4. Ibuprofen 200mg -->
+                <div class="medicine-card" data-name="Ibuprofen 200mg" data-category="Pain Relief">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Ibuprofen 200mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Pain Relief</span>
+                        <h3 class="card-title">Ibuprofen 200mg</h3>
+                        <p class="card-desc">Anti-inflammatory painkiller used for mild to moderate pain, dental pain, menstrual cramps, and arthritis.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 60</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 5. Diclofenac 50mg -->
+                <div class="medicine-card" data-name="Diclofenac 50mg" data-category="Pain Relief">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Diclofenac 50mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Pain Relief</span>
+                        <h3 class="card-title">Diclofenac 50mg</h3>
+                        <p class="card-desc">Powerful NSAID for treating acute pain, rheumatoid arthritis, osteoarthritis, and post-operative pain.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 65</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 6. Aspirin 75mg -->
+                <div class="medicine-card" data-name="Aspirin 75mg" data-category="Heart Care">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Aspirin 75mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Heart Care</span>
+                        <h3 class="card-title">Aspirin 75mg</h3>
+                        <p class="card-desc">Low-dose aspirin for cardiovascular protection. Helps prevent blood clots, heart attacks, and strokes.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 45</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 7. Amoxicillin 500mg -->
+                <div class="medicine-card" data-name="Amoxicillin 500mg" data-category="Antibiotics">
+                    <div class="card-image">
+                        <img src="images/medicine-capsules.png" alt="Amoxicillin 500mg capsules">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Antibiotics</span>
+                        <h3 class="card-title">Amoxicillin 500mg</h3>
+                        <p class="card-desc">Broad-spectrum penicillin antibiotic for bacterial infections of the ear, nose, throat, and urinary tract.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 120</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 8. Azithromycin 250mg -->
+                <div class="medicine-card" data-name="Azithromycin 250mg" data-category="Antibiotics">
+                    <div class="card-image">
+                        <img src="images/medicine-capsules.png" alt="Azithromycin 250mg capsules">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Antibiotics</span>
+                        <h3 class="card-title">Azithromycin 250mg</h3>
+                        <p class="card-desc">Macrolide antibiotic for respiratory infections, pneumonia, skin infections, and sexually transmitted diseases.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 180</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 9. Cetirizine 10mg -->
+                <div class="medicine-card" data-name="Cetirizine 10mg" data-category="Cold & Flu">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Cetirizine 10mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Cold &amp; Flu</span>
+                        <h3 class="card-title">Cetirizine 10mg</h3>
+                        <p class="card-desc">Non-drowsy antihistamine for allergies, hay fever, runny nose, sneezing, and itchy watery eyes.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 30</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 10. Cough Syrup -->
+                <div class="medicine-card" data-name="Cough Syrup" data-category="Cold & Flu">
+                    <div class="card-image">
+                        <img src="images/medicine-syrup.png" alt="Cough Syrup bottle">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Cold &amp; Flu</span>
+                        <h3 class="card-title">Cough Syrup</h3>
+                        <p class="card-desc">Effective cough suppressant and expectorant formula for dry and wet cough. Suitable for adults and children.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 150</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 11. Nasal Spray -->
+                <div class="medicine-card" data-name="Nasal Spray" data-category="Cold & Flu">
+                    <div class="card-image">
+                        <img src="images/medicine-drops.png" alt="Nasal Spray bottle">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Cold &amp; Flu</span>
+                        <h3 class="card-title">Nasal Spray</h3>
+                        <p class="card-desc">Saline nasal spray for relieving nasal congestion, sinusitis, and blocked nose due to cold and allergies.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 120</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 12. Vitamin C 1000mg -->
+                <div class="medicine-card" data-name="Vitamin C 1000mg" data-category="Vitamins">
+                    <div class="card-image">
+                        <img src="images/medicine-vitamins.png" alt="Vitamin C 1000mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Vitamins</span>
+                        <h3 class="card-title">Vitamin C 1000mg</h3>
+                        <p class="card-desc">High-potency Vitamin C supplement to boost immunity, support collagen production, and protect against oxidative stress.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 350</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 13. Vitamin D3 -->
+                <div class="medicine-card" data-name="Vitamin D3" data-category="Vitamins">
+                    <div class="card-image">
+                        <img src="images/medicine-vitamins.png" alt="Vitamin D3 supplements">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Vitamins</span>
+                        <h3 class="card-title">Vitamin D3</h3>
+                        <p class="card-desc">Essential vitamin for bone health, calcium absorption, and immune system support. Recommended for daily use.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 400</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 14. Multivitamins -->
+                <div class="medicine-card" data-name="Multivitamins" data-category="Vitamins">
+                    <div class="card-image">
+                        <img src="images/medicine-vitamins.png" alt="Multivitamin supplement bottle">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Vitamins</span>
+                        <h3 class="card-title">Multivitamins</h3>
+                        <p class="card-desc">Complete daily multivitamin formula with essential vitamins and minerals for overall health and energy support.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 550</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 15. Calcium Tablets -->
+                <div class="medicine-card" data-name="Calcium Tablets" data-category="Vitamins">
+                    <div class="card-image">
+                        <img src="images/medicine-vitamins.png" alt="Calcium supplement tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Vitamins</span>
+                        <h3 class="card-title">Calcium Tablets</h3>
+                        <p class="card-desc">Calcium supplement with Vitamin D for strong bones and teeth. Recommended for women and elderly patients.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 300</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 16. Metformin 500mg -->
+                <div class="medicine-card" data-name="Metformin 500mg" data-category="Diabetes">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Metformin 500mg tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Diabetes</span>
+                        <h3 class="card-title">Metformin 500mg</h3>
+                        <p class="card-desc">First-line oral medication for managing Type 2 diabetes. Helps control blood sugar by improving insulin sensitivity.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 90</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 17. Insulin Pen -->
+                <div class="medicine-card" data-name="Insulin Pen" data-category="Diabetes">
+                    <div class="card-image">
+                        <img src="images/medicine-drops.png" alt="Insulin pen device">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Diabetes</span>
+                        <h3 class="card-title">Insulin Pen</h3>
+                        <p class="card-desc">Pre-filled insulin pen for convenient and accurate insulin delivery. Used for Type 1 and Type 2 diabetes management.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 1,200</span>
+                            <span class="card-availability limited">Limited Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 18. Glucose Powder -->
+                <div class="medicine-card" data-name="Glucose Powder" data-category="Diabetes">
+                    <div class="card-image">
+                        <img src="images/medicine-vitamins.png" alt="Glucose powder container">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Diabetes</span>
+                        <h3 class="card-title">Glucose Powder</h3>
+                        <p class="card-desc">Instant energy glucose powder for quick energy boost. Useful for treating hypoglycemia and dehydration recovery.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 120</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 19. Omeprazole 20mg -->
+                <div class="medicine-card" data-name="Omeprazole 20mg" data-category="Digestive Health">
+                    <div class="card-image">
+                        <img src="images/medicine-capsules.png" alt="Omeprazole 20mg capsules">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Digestive Health</span>
+                        <h3 class="card-title">Omeprazole 20mg</h3>
+                        <p class="card-desc">Proton pump inhibitor that reduces stomach acid. Used for acid reflux, heartburn, and peptic ulcer treatment.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 80</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 20. Esomeprazole 40mg -->
+                <div class="medicine-card" data-name="Esomeprazole 40mg" data-category="Digestive Health">
+                    <div class="card-image">
+                        <img src="images/medicine-capsules.png" alt="Esomeprazole 40mg capsules">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Digestive Health</span>
+                        <h3 class="card-title">Esomeprazole 40mg</h3>
+                        <p class="card-desc">Advanced proton pump inhibitor for GERD, erosive esophagitis, and H. pylori eradication therapy.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 130</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 21. Antacid Tablets -->
+                <div class="medicine-card" data-name="Antacid Tablets" data-category="Digestive Health">
+                    <div class="card-image">
+                        <img src="images/medicine-pills.png" alt="Antacid tablets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Digestive Health</span>
+                        <h3 class="card-title">Antacid Tablets</h3>
+                        <p class="card-desc">Fast-acting chewable antacid for quick relief from heartburn, indigestion, and stomach acidity.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 55</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 22. ORS Sachets -->
+                <div class="medicine-card" data-name="ORS Sachets" data-category="Digestive Health">
+                    <div class="card-image">
+                        <img src="images/medicine-vitamins.png" alt="ORS sachets packets">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Digestive Health</span>
+                        <h3 class="card-title">ORS Sachets</h3>
+                        <p class="card-desc">Oral rehydration salts for preventing and treating dehydration caused by diarrhea, vomiting, or heat exhaustion.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 25</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 23. Hydrocortisone Cream -->
+                <div class="medicine-card" data-name="Hydrocortisone Cream" data-category="Skin Care">
+                    <div class="card-image">
+                        <img src="images/medicine-cream.png" alt="Hydrocortisone cream tube">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Skin Care</span>
+                        <h3 class="card-title">Hydrocortisone Cream</h3>
+                        <p class="card-desc">Topical corticosteroid for relieving skin inflammation, itching, redness, and allergic skin reactions.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 150</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 24. Antiseptic Solution -->
+                <div class="medicine-card" data-name="Antiseptic Solution" data-category="First Aid">
+                    <div class="card-image">
+                        <img src="images/first-aid.png" alt="Antiseptic solution bottle">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">First Aid</span>
+                        <h3 class="card-title">Antiseptic Solution</h3>
+                        <p class="card-desc">Medical-grade antiseptic liquid for cleaning and disinfecting wounds, cuts, and minor skin injuries.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 95</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 25. Bandages Pack -->
+                <div class="medicine-card" data-name="Bandages Pack" data-category="First Aid">
+                    <div class="card-image">
+                        <img src="images/first-aid.png" alt="Bandages pack">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">First Aid</span>
+                        <h3 class="card-title">Bandages Pack</h3>
+                        <p class="card-desc">Sterile adhesive bandages in assorted sizes for wound protection. Includes waterproof and fabric options.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 75</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 26. Hand Sanitizer -->
+                <div class="medicine-card" data-name="Hand Sanitizer" data-category="First Aid">
+                    <div class="card-image">
+                        <img src="images/first-aid.png" alt="Hand sanitizer bottle">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">First Aid</span>
+                        <h3 class="card-title">Hand Sanitizer</h3>
+                        <p class="card-desc">70% alcohol-based hand sanitizer gel for effective germ protection. Moisturizing formula that does not dry hands.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 60</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 27. Digital Thermometer -->
+                <div class="medicine-card" data-name="Digital Thermometer" data-category="First Aid">
+                    <div class="card-image">
+                        <img src="images/first-aid.png" alt="Digital thermometer">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">First Aid</span>
+                        <h3 class="card-title">Digital Thermometer</h3>
+                        <p class="card-desc">Accurate digital thermometer with fast reading, memory recall, and fever alarm. Suitable for oral and underarm use.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 250</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 28. Eye Drops -->
+                <div class="medicine-card" data-name="Eye Drops" data-category="Eye Care">
+                    <div class="card-image">
+                        <img src="images/medicine-drops.png" alt="Eye drops bottle">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Eye Care</span>
+                        <h3 class="card-title">Eye Drops</h3>
+                        <p class="card-desc">Lubricating eye drops for dry, tired, and irritated eyes. Provides soothing moisture and comfort throughout the day.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 110</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 29. Baby Gripe Water -->
+                <div class="medicine-card" data-name="Baby Gripe Water" data-category="Baby Care">
+                    <div class="card-image">
+                        <img src="images/medicine-syrup.png" alt="Baby gripe water bottle">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Baby Care</span>
+                        <h3 class="card-title">Baby Gripe Water</h3>
+                        <p class="card-desc">Gentle herbal formula to relieve colic, gas, stomach discomfort, and hiccups in infants and young babies.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 140</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+                <!-- 30. Baby Diaper Cream -->
+                <div class="medicine-card" data-name="Baby Diaper Cream" data-category="Baby Care">
+                    <div class="card-image">
+                        <img src="images/medicine-cream.png" alt="Baby diaper cream tube">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-category">Baby Care</span>
+                        <h3 class="card-title">Baby Diaper Cream</h3>
+                        <p class="card-desc">Protective barrier cream for preventing and treating diaper rash. Zinc oxide formula soothes and heals baby skin.</p>
+                        <div class="card-footer">
+                            <span class="card-price">Rs. 200</span>
+                            <span class="card-availability in-stock">In Stock</span>
+                        </div>
+                        <button class="card-btn">View Details</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- No Results Message -->
+            <div class="no-results" id="noResults">
+                <h3>No medicines found</h3>
+                <p>Try searching with a different name or category.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ============================
+         FOOTER
+         ============================ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>Med<span>Care</span></h3>
+                    <p>MedCare Pharmacy is your trusted neighborhood pharmacy providing quality medicines, healthcare products, and professional pharmaceutical services since 2014. We are committed to your health and well-being.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="medicines.html">Medicines</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="medicines.html">Pain Relief</a></li>
+                        <li><a href="medicines.html">Cold &amp; Flu</a></li>
+                        <li><a href="medicines.html">Vitamins</a></li>
+                        <li><a href="medicines.html">First Aid</a></li>
+                        <li><a href="medicines.html">Diabetes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <span class="contact-icon">📧</span>
+                            <span>info@medcarepharmacy.com</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <span>+92 300 1234567</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>123 Health Street, Medical Plaza, Lahore, Pakistan</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">🕐</span>
+                            <span>Mon - Sat: 9:00 AM - 10:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 MedCare Pharmacy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

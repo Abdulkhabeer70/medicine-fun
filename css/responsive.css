@@ -1,0 +1,441 @@
+/* ============================
+   RESPONSIVE CSS - MedCare Pharmacy
+   ============================ */
+
+/* --- Tablet (max-width: 1024px) --- */
+@media screen and (max-width: 1024px) {
+    .hero .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .medicine-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .medicines-page .medicine-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-hero .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-section .container {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-vision-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- Large Mobile (max-width: 768px) --- */
+@media screen and (max-width: 768px) {
+    /* Navigation - Hamburger Menu */
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background-color: var(--white);
+        flex-direction: column;
+        padding: 20px;
+        gap: 0;
+        border-bottom: 1px solid var(--border-color);
+        box-shadow: var(--shadow-md);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 12px 0;
+        border-bottom: 1px solid var(--border-color);
+        width: 100%;
+    }
+
+    .nav-links a:last-child {
+        border-bottom: none;
+    }
+
+    .nav-links a.active::after {
+        display: none;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    /* Sections */
+    .section {
+        padding: 50px 0;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    /* Medicine Grid */
+    .medicine-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .medicines-page .medicine-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Categories */
+    .categories-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    /* Features */
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Testimonials */
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Team */
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Page Header */
+    .page-header h1 {
+        font-size: 26px;
+    }
+
+    /* About Hero */
+    .about-hero-image img {
+        height: 250px;
+    }
+
+    .about-hero-content h1 {
+        font-size: 28px;
+    }
+
+    /* Services */
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Filter bar scroll */
+    .filter-bar {
+        justify-content: flex-start;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: 8px;
+    }
+
+    .filter-btn {
+        white-space: nowrap;
+    }
+}
+
+/* --- Small Mobile (max-width: 480px) --- */
+@media screen and (max-width: 480px) {
+    body {
+        font-size: 15px;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    /* Hero */
+    .hero-content h1 {
+        font-size: 26px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 200px;
+    }
+
+    /* Medicine Grid - Single Column */
+    .medicine-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .medicines-page .medicine-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .medicine-card .card-image {
+        height: 200px;
+    }
+
+    /* Categories - Single Column */
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Section spacing */
+    .section {
+        padding: 40px 0;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .section-subtitle {
+        font-size: 14px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 40px 0 0;
+    }
+
+    /* Contact Form */
+    .contact-form-wrapper {
+        padding: 25px 18px;
+    }
+
+    /* Team */
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Page Header */
+    .page-header {
+        padding: 30px 0;
+    }
+
+    .page-header h1 {
+        font-size: 22px;
+    }
+
+    /* About hero */
+    .about-hero {
+        padding: 30px 0;
+    }
+
+    .about-hero-content h1 {
+        font-size: 24px;
+    }
+
+    .about-hero-image img {
+        height: 200px;
+    }
+
+    /* Mission/Vision cards */
+    .mission-card,
+    .vision-card {
+        padding: 25px;
+    }
+
+    /* Search */
+    .search-wrapper {
+        flex-direction: column;
+    }
+
+    .search-input {
+        width: 100%;
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+        font-size: 13px;
+    }
+
+    /* Nav brand */
+    .nav-brand .brand-name {
+        font-size: 17px;
+    }
+}
+
+/* ============================
+   RESPONSIVE: Modal & Cart
+   ============================ */
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+    .detail-modal-content {
+        flex-direction: column;
+    }
+
+    .detail-modal-image {
+        width: 100%;
+        min-height: auto;
+        max-height: 200px;
+        padding: 20px;
+    }
+
+    .detail-modal-info {
+        max-height: 60vh;
+    }
+}
+
+/* Large Mobile */
+@media screen and (max-width: 768px) {
+    .detail-modal {
+        border-radius: 12px;
+        max-height: 85vh;
+    }
+
+    .detail-modal-overlay {
+        padding: 12px;
+    }
+
+    .detail-modal-image {
+        max-height: 160px;
+        padding: 16px;
+    }
+
+    .detail-modal-info {
+        padding: 20px 18px;
+        max-height: 55vh;
+    }
+
+    .modal-name {
+        font-size: 20px;
+    }
+
+    .modal-meta-row {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .cart-drawer {
+        width: 100%;
+        max-width: 100vw;
+    }
+
+    /* Card action buttons stack on very small cards */
+    .card-actions {
+        gap: 6px;
+    }
+
+    .card-btn-details,
+    .card-btn-cart {
+        font-size: 12px;
+        padding: 8px 6px;
+    }
+}
+
+/* Small Mobile */
+@media screen and (max-width: 480px) {
+    .detail-modal-image {
+        max-height: 140px;
+        padding: 12px;
+    }
+
+    .detail-modal-info {
+        padding: 16px 14px;
+    }
+
+    .modal-name {
+        font-size: 18px;
+    }
+
+    .modal-desc {
+        font-size: 13px;
+    }
+
+    .modal-meta-row {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-detail-section {
+        padding: 10px 12px;
+    }
+
+    .toast-notification {
+        left: 16px;
+        right: 16px;
+        transform: translateX(0) translateY(80px);
+        white-space: normal;
+    }
+
+    .toast-notification.toast-show {
+        transform: translateX(0) translateY(0);
+    }
+
+    .toast-notification.toast-hide {
+        transform: translateX(0) translateY(80px);
+    }
+
+    .card-actions {
+        flex-direction: column;
+    }
+}
