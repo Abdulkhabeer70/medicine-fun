@@ -439,3 +439,76 @@
         flex-direction: column;
     }
 }
+
+/* ============================
+   RESPONSIVE: Checkout Page
+   ============================ */
+@media screen and (max-width: 1024px) {
+    .checkout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-totals {
+        position: static;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .steps-track {
+        max-width: 100%;
+    }
+
+    .step-label {
+        font-size: 10px;
+    }
+
+    .step-line {
+        min-width: 30px;
+    }
+
+    .checkout-item {
+        flex-wrap: wrap;
+    }
+
+    .checkout-item-actions {
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-between;
+        margin-top: 8px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .confirmation-card {
+        padding: 24px 18px;
+    }
+
+    .order-info-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .confirmation-actions {
+        flex-direction: column;
+    }
+
+    .confirmation-actions .btn {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .order-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-card {
+        padding: 18px;
+    }
+
+    .checkout-item-img {
+        width: 50px;
+        height: 50px;
+    }
+}

@@ -713,12 +713,7 @@ function initMedicineButtons() {
                 showToast('Your cart is empty!', 'error');
                 return;
             }
-            var total = cart.reduce(function (s, i) { return s + i.price * i.qty; }, 0);
-            showToast('Order placed! Total: Rs. ' + total.toLocaleString(), 'success');
-            cart = [];
-            saveCart();
-            renderCartDrawer();
-            closeCartDrawer();
+            window.location.href = 'checkout.html';
         });
     }
 
